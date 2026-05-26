@@ -1,0 +1,16 @@
+{
+  "name": "Daily Quote Card",
+  "description": "A HubSpot app that displays a daily inspirational quote card on the Contact record tab, fetched from ZenQuotes API via a serverless backend.",
+  "uid": "daily_quote_card",
+  "scopes": ["crm.objects.contacts.read", "crm.objects.contacts.write"],
+  "public": false,
+  "extensions": {
+    "crm": {
+      "cards": [
+        {
+          "file": "extensions/example-card.json"
+        }
+      ]
+    }
+  }
+}

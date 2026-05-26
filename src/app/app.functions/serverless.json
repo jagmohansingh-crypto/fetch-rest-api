@@ -1,0 +1,12 @@
+{
+  "appFunctions": {
+    "fetchQuote": {
+      "file": "function.js",
+      "secrets": [],
+      "endpoint": {
+        "path": "quote",
+        "method": ["GET"]
+      }
+    }
+  }
+}
