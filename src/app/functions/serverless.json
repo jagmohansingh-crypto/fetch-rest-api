@@ -1,10 +1,10 @@
 {
   "appFunctions": {
-    "fetchQuote": {
-      "file": "function.js",
+    "fetchData": {
+      "file": "fetch-data.js",
       "secrets": [],
       "endpoint": {
-        "path": "quote",
+        "path": "fetch-data",
         "method": ["GET"]
       }
     }

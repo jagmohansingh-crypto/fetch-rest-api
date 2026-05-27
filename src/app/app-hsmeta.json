@@ -1,0 +1,19 @@
+{
+  "uid": "fetch-data-app",
+  "type": "app",
+  "config": {
+    "name": "Fetch Rest API App",
+    "description": "A HubSpot developer project that fetches objects from restful-api.dev.",
+    "distribution": "private",
+    "auth": {
+      "type": "oauth",
+      "redirectUrls": ["https://localhost:3000/oauth-callback"],
+      "requiredScopes": ["crm.objects.contacts.read", "oauth"]
+    },
+    "permittedUrls": {
+      "fetch": ["https://api.restful-api.dev"],
+      "iframe": [],
+      "img": []
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "fetch-data-function",
+  "version": "1.0.0",
+  "author": "HubSpot",
+  "license": "MIT",
+  "description": "Serverless function for fetching REST API data",
+  "dependencies": {
+    "axios": "^0.27.2"
+  }
+}
