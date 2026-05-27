@@ -5,6 +5,9 @@ const axios = require("axios");
 exports.main = async (context = {}) => {
   try {
     // Fetch the list of objects from the new REST API
+     // Fetch the list of objects from the new REST API
+      // Fetch the list of objects from the new REST API
+       // Fetch the list of objects from the new REST API
     const response = await axios.get("https://api.restful-api.dev/objects", {
       headers: { "Content-Type": "application/json" },
       timeout: 5000,
